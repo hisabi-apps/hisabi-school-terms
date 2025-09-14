@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Hisabi School</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary-color: #374151;
+            --accent-color: #ef4444;
+            --light-color: #f3f4f6;
+            --dark-color: #1f2937;
+            --success-color: #10b981;
+            --card-bg: #ffffff;
+            --body-bg: #f9fafb;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: var(--body-bg);
+            color: var(--secondary-color);
+            line-height: 1.6;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(120deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        header::after {
+            content: "";
+            position: absolute;
+            bottom: -80px;
+            left: -80px;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 50%;
+        }
+        
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .logo {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .logo i {
+            font-size: 45px;
+            color: var(--primary-color);
+        }
+        
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-left: 5px solid var(--primary-color);
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--light-color);
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        h2 i {
+            margin-right: 12px;
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            margin: 20px 0 12px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        h3 i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+        
+        p {
+            margin-bottom: 18px;
+            text-align: justify;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+        
+        ul {
+            padding-left: 28px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+            position: relative;
+        }
+        
+        li::before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .highlight {
+            background-color: #fff8e6;
+            padding: 20px;
+            border-left: 4px solid #ffc107;
+            border-radius: 8px;
+            margin: 20px 0;
+            position: relative;
+        }
+        
+        .note {
+            background-color: #e8f4fd;
+            padding: 20px;
+            border-left: 4px solid var(--primary-color);
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .warning {
+            background-color: #ffebee;
+            padding: 20px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .contact-info {
+            background: linear-gradient(120deg, var(--secondary-color), var(--dark-color));
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            color: #93c5fd;
+            text-decoration: underline;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            color: var(--secondary-color);
+            border-top: 1px solid var(--light-color);
+            font-size: 0.95rem;
+        }
+        
+        .effective-date {
+            text-align: right;
+            font-style: italic;
+            color: #6b7280;
+            margin-bottom: 25px;
+            font-size: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            header {
+                padding: 2rem 1.5rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 22px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+        
+        .section-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--light-color);
+            border-radius: 10px;
+            margin-right: 15px;
+            color: var(--primary-color);
+        }
+        
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, var(--light-color), transparent);
+            margin: 25px 0;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+        
+        .legal-notice {
+            font-size: 0.9rem;
+            color: #6b7280;
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+    
+    <header>
+        <div class="logo-container">
+            <div class="logo">
+                <i class="fas fa-file-contract"></i>
+            </div>
+        </div>
+        <h1>Terms & Conditions</h1>
+        <p class="subtitle">Hisabi School - Please read these terms carefully before using our app</p>
+    </header>
+    
+    <div class="container">
+        <p class="effective-date">Effective Date: September 16, 2025</p>
+        
+        <div class="card">
+            <h2><i class="fas fa-gavel section-icon"></i>Introduction</h2>
+            <p>Welcome to the Hisabi School! These Terms of Service (hereinafter referred to as "Terms") constitute a legal agreement between you (hereinafter referred to as "User" or "you") and NovaMinds (hereinafter referred to as "we", "our", or "Developer"), the developer of the Hisabi Univ Pro app (hereinafter referred to as the "App"). By using or accessing the App, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the App.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-check-circle section-icon"></i>Acceptance</h2>
+            <p>By using the App, you acknowledge that you have read, understood, and agree to be bound by these Terms, in addition to our Privacy Policy.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-id-card section-icon"></i>License Granted</h2>
+            <p>We grant you a personal, limited, non-exclusive, non-transferable, non-sublicensable license to use the App on your personal device in accordance with these Terms. This license is for the sole purpose of enabling you to use and enjoy the benefit of the App's features as permitted by these Terms.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-calculator section-icon"></i>App Usage</h2>
+            
+            <h3><i class="fas fa-bullseye"></i>Purpose</h3>
+            <p>The App is designed to assist you in calculating university averages and performing basic management of your academic data.</p>
+            
+            <h3><i class="fas fa-database"></i>Input Data</h3>
+            <p>You are solely responsible for the accuracy and completeness of the data you enter into the App. This data is stored locally on your device only and is not collected or stored by us.</p>
+            
+            <h3><i class="fas fa-chart-line"></i>Accuracy</h3>
+            <p>While the App strives to provide accurate calculations, it relies on the data you provide. We always recommend verifying final calculations with your university's official records. The App is intended for assistance and estimation purposes only.</p>
+            
+            <div class="warning">
+                <p><strong>Disclaimer:</strong> The developers are not responsible for any academic decisions made based on the calculations provided by this app. Always verify with official university sources.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-ban section-icon"></i>Prohibited Conduct</h2>
+            <p>When using the App, you agree not to:</p>
+            <ul>
+                <li>Use the App for any illegal or unauthorized purpose.</li>
+                <li>Modify, adapt, translate, reverse engineer, decompile, or attempt to derive the source code of the App.</li>
+                <li>Remove or obscure any copyright, trademark, or other proprietary notices from the App.</li>
+                <li>Distribute, license, rent, sell, resell, transfer, or otherwise commercially exploit the App in any way.</li>
+                <li>Use the App in any manner that could interfere with, disrupt, negatively affect, or inhibit other users from fully enjoying the App.</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-copyright section-icon"></i>Intellectual Property</h2>
+            <p>All intellectual property rights in the App, including but not limited to, copyrights, patents, trademarks, trade secrets, and designs, are owned by NovaMinds. These Terms do not grant you any rights to our intellectual property except for the limited license to use the App as set forth herein.</p>
+            
+            <div class="note">
+                <p>The "Hisabi School" name, logo, and all related names, logos, product and service names, designs, and slogans are trademarks of NovaMinds. You may not use these marks without our prior written permission.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-ad section-icon"></i>Advertisements</h2>
+            <p>The App contains advertisements provided by third parties, such as Google AdMob. These advertisements are not controlled by us and may use non-personal information and advertising IDs to deliver ads relevant to your interests. Data collection and usage practices by ad providers are subject to their respective privacy policies.</p>
+            
+            <div class="highlight">
+                <p>You can learn more about how Google uses information by visiting <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. For more details about AdMob, please refer to <a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Privacy Policy</a>.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-exclamation-triangle section-icon"></i>Disclaimer of Warranties</h2>
+            <p>The App is provided "as is" and "as available" without any warranties of any kind, either express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the App will be error-free or that its operation will be uninterrupted.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-balance-scale section-icon"></i>Limitation of Liability</h2>
+            <p>To the maximum extent permitted by applicable law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:</p>
+            <ul>
+                <li>Your access to or use of or inability to access or use the App</li>
+                <li>Any conduct or content of any third party on the App</li>
+                <li>Any content obtained from the App</li>
+                <li>Unauthorized access, use, or alteration of your transmissions or content</li>
+            </ul>
+            <p>Whether based on warranty, contract, tort (including negligence), or any other legal theory, whether or not we have been informed of the possibility of such damage.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-shield-alt section-icon"></i>Indemnification</h2>
+            <p>You agree to indemnify and hold NovaMinds harmless from and against any and all claims, liabilities, damages, losses, costs, and expenses, including reasonable attorneys' fees, arising out of or in any way connected with:</p>
+            <ul>
+                <li>Your access to or use of the App</li>
+                <li>Your breach of these Terms</li>
+                <li>Your violation of any right of a third party, including without limitation, any intellectual property or privacy right</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-exchange-alt section-icon"></i>Changes to the Terms</h2>
+            <p>We may modify or update these Terms from time to time. Any changes will be posted on this page with an updated "Effective Date". We advise you to review these Terms periodically. Your continued use of the App after any modifications are posted constitutes your acceptance of those changes.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-ban section-icon"></i>Termination</h2>
+            <p>We may terminate or suspend your access to the App immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms. Upon termination, your right to use the App will immediately cease.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-balance-scale-left section-icon"></i>Governing Law and Dispute Resolution</h2>
+            <p>These Terms shall be governed and construed in accordance with the laws of Algeria, without regard to its conflict of law provisions. Any disputes arising out of or in connection with these Terms shall be settled exclusively in the courts of Algeria.</p>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-file-alt section-icon"></i>General Provisions</h2>
+            <p>These Terms, together with the Privacy Policy, constitute the entire agreement between you and NovaMinds regarding the use of the App. If any provision of these Terms is held to be invalid or unenforceable by a court of competent jurisdiction, the remaining provisions of these Terms will be interpreted in a manner consistent with the original intent of the parties, and the remaining provisions will remain in full force and effect.</p>
+            
+            <div class="note">
+                <p>Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-envelope section-icon"></i>Contact Us</h2>
+            <p>If you have any questions or concerns about these Terms, please contact NovaMinds at:</p>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> Email: <a href="mailto:hisabi.app@gmail.com">hisabi.app@gmail.com</a></p>
+                <p><i class="fas fa-user-tie"></i> Developer: MOHAND MAHDI (NovaMinds)</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="divider"></div>
+        <p class="copyright">© 2025 Hisabi School. All rights reserved</p>
+        <p class="legal-notice">These terms of service were last updated on September 16, 2025</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for back to top button
+        document.querySelector('.back-to-top').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Show/hide back to top button based on scroll position
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+        
+        // Add subtle animation to cards when they come into view
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            cards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
